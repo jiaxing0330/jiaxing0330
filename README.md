@@ -1,20 +1,64 @@
-# Jiaxing Wei · 魏佳星
+# 魏佳星 · Jiaxing Wei
 
-**商业分析与应用统计 · Business Analytics & Applied Statistics**
+**北京工商大学 · 经济统计学本科生**
 
-北京工商大学经济统计学本科生，预计 2027 年 6 月毕业。我的项目涵盖企业经营分析、时间序列预测和跨系统数据核对，主要使用 Python、R、SQL 和 Excel。
+Economic Statistics undergraduate at Beijing Technology and Business University · Expected graduation June 2027
 
-I study economic statistics at Beijing Technology and Business University. My work includes business benchmarking, time-series forecasting, and data quality checks across systems.
+我做过采购数据对账、航司经营分析，也和队友一起做过交通流预测。我喜欢先弄清数据怎么算，再看看结论经不经得起比较。
+
+## 学业 · Education
+
+| 校内 GPA | 算术均分 | 雅思 IELTS |
+| :---: | :---: | :---: |
+| **3.86 / 5.00** | **89.22 / 100** | **7.5 / 9** |
+
+优秀学生二等奖学金 · 预计 2027 年 6 月毕业
+
+<details>
+<summary>展开核心课程与雅思单项</summary>
+
+- **核心课程**：R 软件统计分析（100）、金融计量学（99）、大数据分析统计建模（97）、回归分析（96）、多元统计分析（95）、市场调查（93）。
+- **雅思**：听力 7.5、阅读 8.0、写作 6.5、口语 7.0。
+- **常用工具**：Python、R、SQL、Excel。
+
+</details>
 
 **[中文作品集](https://jiaxing0330.github.io/) · [English portfolio](https://jiaxing0330.github.io/en.html)**
 
-## 代表项目 · Selected Work
+## 实习 · Internships
 
-- **[国航经营与竞争力分析](https://jiaxing0330.github.io/#air-china)** · 课程团队项目。用公开年报与 ESG 披露对比三家航司，在 Excel 中检验财务评分对权重变化的敏感性，并用股吧标题情绪作为补充观察。
-- **[Orion 交通流量预测](https://jiaxing0330.github.io/#traffic)** · 全国大学生统计建模大赛北京赛区本科生组一等奖。协助复现对比模型、绘制模型流程图并参与写作。团队在 TaxiBJ 上报告的 MAE 为 34.51，LSTM 基线为 51.89。
-- **[月球基地混合物流优化](https://jiaxing0330.github.io/#lunar)** · 2026 MCM/ICM Honorable Mention。提出分阶段比较建设与维系需求，并将环境影响纳入建模，参与绘图和论文撰写。
-- **[量化因子与分层回测](https://jiaxing0330.github.io/#worldquant)** · WorldQuant Challenge Gold Level。个人完成因子构造、IC/IR 计算与分层回测，尝试集成多个因子。
+- **2026.06–08 · 睿智合创** — 跟进客户上线，核对销售和研发侧的产品名称及配置参数。
+- **2026.01–03 · 立信会计师事务所** — 用 Python 核对两套采购系统的订单与金额，输出差异清单。
+- **2025.07–08 · 交通银行北京分行** — 参与企业走访，整理授信分析所需的经营和财务数据。
 
-## 实习与研究 · Experience & Research
+<details>
+<summary>展开实习细节</summary>
 
-曾在**睿智合创**做数字化运营与数据校验，在**立信**用 Python 核对两套采购系统的订单与金额，并在**交通银行北京分行**协助整理授信分析数据。参与能源经济预测课题组，并作为第二作者参与 Orion 时空预测研究稿件。 [实习经历](https://jiaxing0330.github.io/#experience) · [论文与研究](https://jiaxing0330.github.io/#research)
+- **睿智合创**：协助搭建表单和工作流程，用 R 检查三张底层数据表的完整性和业务逻辑。
+- **立信**：统一订单号和币种口径，分别列出未匹配订单和金额差异，交付 Python 脚本与书面总结。
+- **交通银行**：用 Python 处理企业经营与财务信息，协助整理对公授信分析材料。
+
+[实习经历](https://jiaxing0330.github.io/#experience)
+
+</details>
+
+## 项目与竞赛 · Selected Work
+
+- **2026.02 · [月球基地混合物流优化](https://jiaxing0330.github.io/#lunar)** — 2026 MCM/ICM Honorable Mention。提出分阶段分析建设与维系需求，参与建模、绘图与论文撰写。
+- **2025.12 · [国航经营与竞争力分析](https://jiaxing0330.github.io/#air-china)** — Excel 课程团队项目，比较三家航司的财务、投资者论坛情绪与 ESG 表现。
+- **2025.11 · [标普 500 日收益率的 ARMA 预测](https://jiaxing0330.github.io/#arma)** — 双人课程项目，用最后 20 个交易日比较候选模型的预测表现。
+- **2025.07–08 · [量化因子与分层回测](https://jiaxing0330.github.io/#worldquant)** — WorldQuant Challenge Gold Level。构造因子，计算 IC/IR 并按因子值分组回测。
+- **2025.07–08 · [微博热搜数据采集](https://jiaxing0330.github.io/#weibo)** — 用 Python 从动态榜单整理热词和阅读量等结构化字段。
+- **2025.03–04 · [Orion 交通流量预测](https://jiaxing0330.github.io/#traffic)** — 全国大学生统计建模大赛北京赛区本科生组一等奖。协助复现对比模型、绘制流程图并参与写作。
+
+<details>
+<summary>展开两项代表结果</summary>
+
+- **国航**：小组用 Excel 比较三家航司财务表现。按报告的基准权重，国航、东航和南航三年平均得分分别为 4.33、4.06 和 1.70（满分 5）。[切换区间查看对比](https://jiaxing0330.github.io/#air-china)
+- **Orion**：团队在 TaxiBJ 上报告的 MAE 为 34.51，对应 LSTM 基线为 51.89。[查看原图与分工](https://jiaxing0330.github.io/#traffic)
+
+</details>
+
+## 研究 · Research
+
+参与能源经济预测课题组，并作为第二作者参与 Orion 时空预测研究稿件。[论文与研究](https://jiaxing0330.github.io/#research)
