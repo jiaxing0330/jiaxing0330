@@ -23,7 +23,13 @@ Economic Statistics undergraduate at Beijing Technology and Business University 
 
 </details>
 
-**[中文作品集](https://jiaxing0330.github.io/?v=4) · [English portfolio](https://jiaxing0330.github.io/en.html?v=4)**
+### 竞赛奖项 · Competition Awards
+
+- **2026 · 美国大学生数学建模竞赛 H 奖（MCM/ICM Honorable Mention）** · 团队，月球基地混合物流优化。
+- **2025 · 全国大学生统计建模大赛北京市一等奖（本科生组）** · 团队，Orion 交通流量预测。
+- **2025 · WorldQuant Challenge Gold Level（个人）** · 量化因子与分层回测。
+
+**[中文作品集](https://jiaxing0330.github.io/?v=5) · [English portfolio](https://jiaxing0330.github.io/en.html?v=5)**
 
 ## 实习 · Internships
 
@@ -46,12 +52,12 @@ Economic Statistics undergraduate at Beijing Technology and Business University 
 
 ## 项目与竞赛 · Selected Work
 
-- **2026.02 · [月球基地混合物流优化](https://jiaxing0330.github.io/#lunar)** — 2026 MCM/ICM Honorable Mention。提出分阶段分析建设与维系需求，参与建模、绘图与论文撰写。
+- **2026.02 · [月球基地混合物流优化](https://jiaxing0330.github.io/#lunar)** — 提出分阶段分析建设与维系需求，参与建模、绘图与论文撰写。
 - **2025.12 · [国航经营与竞争力分析](https://jiaxing0330.github.io/air-china.html)** — Excel 课程团队项目，结合年报、投资者论坛舆情和 ESG 披露分析航司经营表现。
 - **2025.11 · [标普 500 日收益率的 ARMA 预测](https://jiaxing0330.github.io/#arma)** — 双人课程项目，用最后 20 个交易日比较候选模型的预测表现。
-- **2025.07–08 · [量化因子与分层回测](https://jiaxing0330.github.io/#worldquant)** — WorldQuant Challenge Gold Level。构造因子，计算 IC/IR 并按因子值分组回测。
+- **2025.07–08 · [量化因子与分层回测](https://jiaxing0330.github.io/#worldquant)** — 构造因子，计算 IC/IR 并按因子值分组回测。
 - **2025.07–08 · [微博热搜数据采集](https://jiaxing0330.github.io/#weibo)** — 用 Python 从动态榜单整理热词和阅读量等结构化字段。
-- **2025.03–04 · [Orion 交通流量预测](https://jiaxing0330.github.io/#traffic)** — 全国大学生统计建模大赛北京赛区本科生组一等奖。协助复现对比模型、绘制流程图并参与写作。
+- **2025.03–04 · [Orion 交通流量预测](https://jiaxing0330.github.io/#traffic)** — 协助复现对比模型、绘制流程图并参与写作。
 
 <details>
 <summary>展开两项代表结果</summary>
