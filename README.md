@@ -4,7 +4,7 @@
 
 Economic Statistics undergraduate at Beijing Technology and Business University · Expected graduation June 2027
 
-我做过采购数据对账、航司经营分析，也和队友一起做过交通流预测。我喜欢先弄清数据怎么算，再看看结论经不经得起比较。
+`统计建模` `时间序列` `数据核对` `Python` `R` `SQL` `Excel`
 
 ## 学业 · Education
 
@@ -30,6 +30,7 @@ Economic Statistics undergraduate at Beijing Technology and Business University 
 - **2026.06–08 · 睿智合创** — 跟进客户上线，核对销售和研发侧的产品名称及配置参数。
 - **2026.01–03 · 立信会计师事务所** — 用 Python 核对两套采购系统的订单与金额，输出差异清单。
 - **2025.07–08 · 交通银行北京分行** — 参与企业走访，整理授信分析所需的经营和财务数据。
+- **2024.07–08 · 中石化石油工程建设有限公司** — 财务部实习，跟踪应收账款并用 SQL 分析工程项目风险。
 
 <details>
 <summary>展开实习细节</summary>
@@ -37,6 +38,7 @@ Economic Statistics undergraduate at Beijing Technology and Business University 
 - **睿智合创**：协助搭建表单和工作流程，用 R 检查三张底层数据表的完整性和业务逻辑。
 - **立信**：统一订单号和币种口径，分别列出未匹配订单和金额差异，交付 Python 脚本与书面总结。
 - **交通银行**：用 Python 处理企业经营与财务信息，协助整理对公授信分析材料。
+- **中石化石油工程建设有限公司**：搭建应收账款动态跟踪模型，参与自动分配功能开发，并用 SQL 构建「三线两率」风险模型和五级预警。
 
 [实习经历](https://jiaxing0330.github.io/#experience)
 
